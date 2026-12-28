@@ -1,5 +1,5 @@
-:HL["/_next/static/css/4125d8112e16612e.css","style"]
+:HL["/_next/static/css/8994417505b5042c.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"sol-i-hvoya","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":262240,"c":"$Q2"}]]
-0:{"b":"iENT2yfLRiVYexJSM1ook","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"Lk3KDwx51IcGkDFG8m9Al","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

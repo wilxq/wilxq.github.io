@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>КОНТУР — мебель на заказ и ремонт квартир в Москве</title>
+<meta name="description" content="Кухни, гардеробные, окна и ремонт квартир в Москве и области. Посмотрите проекты студии КОНТУР и рассчитайте предварительную стоимость.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="mark" viewBox="0 0 44 44"><path d="M3 42V2h9v40H3Zm9-20L31 2h10L22 22l19 20H31Z" stroke-width="2"/></symbol>
+</svg>
+<main>
+<header class="wrap" id="top">
+<a class="brand" href="#top"><svg><use href="#mark"/></svg>КОНТУР</a>
+<nav id="menu"><a href="#projects">Проекты</a><a href="#materials">Материалы</a><a href="#workshop">О студии</a><a href="#contacts">Контакты</a><a href="#steps">Этапы работы</a><a href="#faq">Вопросы</a><button data-price>Рассчитать стоимость</button></nav>
+<a class="phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+<button class="outline" data-book>Бесплатный замер <svg><use href="#arrow"/></svg></button>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><span></span><span></span></button>
+</header>
+<section class="hero">
+<div class="copy">
+<div class="intro">
+<div class="location">Москва и область</div>
+<h1>Мебель и интерьеры<br>по вашим меркам</h1>
+<p>Проектируем и изготавливаем кухни, гардеробные и окна. Берём на себя ремонт квартиры от обмеров до установки мебели.</p>
+<button class="cta" data-price>Рассчитать стоимость <svg><use href="#arrow"/></svg></button>
+</div>
+<div class="stats"><div><strong>12 лет</strong>на рынке</div><div><strong>850+</strong>готовых проектов</div><div><strong>5 лет</strong>гарантии</div></div>
+</div>
+<div class="gallery">
+<img id="scene" src="assets/0.webp" fetchpriority="high" alt="Кухня из ореха с каменным островом">
+<div class="bottom">
+<button id="caption" aria-expanded="false" aria-controls="points"></button>
+<div id="points" hidden></div>
+<div class="slides">
+<button class="circle" aria-label="Предыдущий интерьер"><svg><use href="#arrow"/></svg></button>
+<span id="current" aria-live="polite">01</span><i></i><span>04</span>
+<button class="circle" aria-label="Следующий интерьер"><svg><use href="#arrow"/></svg></button></div>
+</div>
+</div>
+</section>
+<section class="wrap block" id="projects">
+<div class="row"><h2>Наши проекты</h2><div id="filters"></div></div>
+<div id="grid"></div>
+<button id="more" class="outline">Показать ещё 3 проекта</button>
+</section>
+<section class="wrap block ruled" id="materials">
+<div class="row"><h2>Материалы фасадов</h2><span>Для кухонь и гардеробных</span></div>
+<div class="samples">
+<div class="cabinet"><img id="facade" loading="lazy" src="assets/finish-4.jpg" alt="Фасады из американского ореха"></div>
+<div class="palette">
+<div id="chips" role="group" aria-label="Оттенок фасадов"></div>
+<div id="description" aria-live="polite"></div>
+<button id="applyFinish" class="cta">Рассчитать с этим фасадом <svg><use href="#arrow"/></svg></button>
+</div></div>
+</section>
+<dialog id="price" aria-labelledby="calcTitle">
+<button class="close" aria-label="Закрыть расчёт">×</button>
+<div class="calculator">
+<div class="calc-intro"><h2 id="calcTitle">Стоимость проекта</h2><p>Узнайте примерную цену без звонка и регистрации.</p>
+<div class="calc-photo"><img id="calcImage" alt=""><span id="calcCaption"></span></div></div>
+<div class="quiz">
+<div id="progress"></div>
+<div id="question" aria-live="polite"></div>
+<div class="actions"><button id="back">Назад</button><button class="cta" id="next">Далее</button></div>
+</div></div></dialog>
+<section class="wrap block">
+<div class="row"><h2>До и после</h2><span>Кухня в ЖК «Садовые кварталы» · 18 м²</span></div>
+<div class="compare">
+<img src="assets/0.webp" alt="Готовая кухня">
+<img src="assets/before.webp" loading="lazy" alt="Помещение до ремонта">
+<span>До</span><span>После</span><div class="line"><b>‹ ›</b></div>
+<input type="range" min="0" max="100" value="44" aria-label="Сравнить кухню до и после ремонта">
+</div>
+</section>
+<section class="wrap block ruled" id="workshop">
+<div class="row"><h2>Своё производство</h2><button class="outline" data-book>Заказать замер с образцами</button></div>
+<div class="work-photo"><img loading="lazy" src="assets/workshop.webp" alt="Мастер проверяет геометрию фасада из ореха на верстаке"></div>
+<div class="craft">
+<div><h3>Подбираем рисунок</h3>Раскладываем листы шпона рядом, чтобы линии древесины переходили с одной дверцы на другую.</div>
+<div><h3>Готовим детали</h3>Раскраиваем плиты по чертежам, закрываем торцы кромкой и сверлим отверстия под выбранную фурнитуру.</div>
+<div><h3>Проверяем сборку</h3>Собираем сложные узлы в цехе. Проверяем зазоры, ход ящиков и открывание фасадов до выезда на монтаж.</div>
+</div>
+</section>
+<section class="wrap block split ruled" id="steps">
+<h2>Этапы работы</h2>
+<ol>
+<li><h3>Знакомство и замер</h3>Обсуждаем ваши привычки, бюджет и сроки. Снимаем размеры, отмечаем розетки, трубы и перепады стен.</li>
+<li><h3>Проект и смета</h3>Показываем планировку и образцы при вашем освещении. Фиксируем комплектацию, цену и сроки в договоре.</li>
+<li><h3>Ремонт и производство</h3>Готовим помещение, проверяем размеры после отделки и запускаем мебель в производство. Присылаем фото каждого этапа.</li>
+<li><h3>Монтаж и приёмка</h3>Устанавливаем мебель, регулируем фасады и убираем упаковку. Вместе проверяем результат и передаём гарантийные документы.</li>
+</ol></section>
+<section class="wrap block split ruled" id="faq">
+<h2>Частые вопросы</h2>
+<div>
+<details><summary>Можно заказать только шкаф или окна?</summary>Да. Сделаем и установим отдельное изделие. Для встроенной мебели проверим, как открываются двери и где проходят коммуникации.</details>
+<details><summary>Сколько времени занимает изготовление кухни?</summary>Обычно от 5 до 8 недель после утверждения чертежей. Для шпона и камня уточняем сроки поставки до подписания договора.</details>
+<details><summary>Когда лучше пригласить замерщика?</summary>До разводки электрики и воды. Так мы сможем привязать розетки и выводы к технике. Перед производством повторим замер по чистовой отделке.</details>
+<details><summary>Может ли измениться цена после замера?</summary>Калькулятор даёт ориентир. В договоре закрепляем итоговую смету. Дополнительные работы начинаем только после согласования цены с вами.</details>
+<details><summary>На что действует гарантия?</summary>На корпус и фасады нашей мебели — 5 лет. Сроки для фурнитуры, окон и отделочных работ указываем отдельно в договоре.</details>
+</div></section>
+</main>
+<footer id="contacts"><div class="wrap">
+<div class="row">
+<div><h2>Обсудим ваш проект?</h2><p>Привезём образцы и подберём отделку при вашем освещении.</p></div>
+<div class="footer-actions"><button class="cta" data-book>Записаться на замер <svg><use href="#arrow"/></svg></button>
+<button class="outline" data-price>Рассчитать стоимость</button></div></div>
+<div class="contact-line"><a href="tel:+74950000000">+7 (495) 000-00-00</a><span>Москва и область</span><a href="#top">Наверх ↑</a></div>
+<a href="#top" class="signature" aria-label="КОНТУР — к началу страницы"><svg viewBox="0 0 1000 183" aria-hidden="true"><text x="-9" y="160" textLength="1015" lengthAdjust="spacingAndGlyphs">КОНТУР</text></svg></a>
+<small>© КОНТУР · Демо-концепт. Проекты, визуализации, цены, контакты и показатели приведены для примера. Формы не передают данные.</small>
+</div></footer>
+<template id="lead">
+<form>
+<label>Имя<input name="name" autocomplete="given-name" required maxlength="60" pattern=".*\S.*" placeholder="Как к вам обращаться?"></label>
+<label>Телефон<input name="phone" autocomplete="tel" type="tel" required maxlength="22" placeholder="+7 (___) ___-__-__"></label>
+<label class="check"><input type="checkbox" required>Даю согласие на обработку персональных данных для связи по заявке</label>
+<button class="cta">Оставить заявку</button>
+<small>Демо-форма. Данные не сохраняются и не отправляются.</small>
+</form>
+</template>
+<dialog aria-labelledby="modalTitle"><button class="close" aria-label="Закрыть">×</button><div id="panel"></div></dialog>
+<dialog id="caseView" aria-labelledby="caseTitle">
+<button class="close" aria-label="Закрыть проект">×</button>
+<article>
+<div class="showcase">
+<img id="frame" alt="">
+<div class="frame-controls">
+<button aria-label="Предыдущий кадр"><svg><use href="#arrow"/></svg></button>
+<span id="frameInfo" aria-live="polite"></span>
+<button aria-label="Следующий кадр"><svg><use href="#arrow"/></svg></button>
+</div></div>
+<div class="story">
+<small id="caseMeta"></small><h2 id="caseTitle"></h2>
+<p id="caseText"></p><div id="film" role="group" aria-label="Ракурсы проекта"></div>
+<button class="cta" data-book>Записаться на замер <svg><use href="#arrow"/></svg></button>
+</div></article></dialog>
+</body></html>
