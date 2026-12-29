@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Демо-концепты сайтов — wilxq</title>
+  <meta name="description" content="Быстрые прототипы и концепты для локального бизнеса. Мебель на заказ и доставка еды.">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: auto;
+      width: min(1180px, 90%);
+      background: #101113;
+      color: #f6f5f2;
+      font: 16px/1.45 "Segoe UI", Arial, sans-serif;
+    }
+    a { color: inherit; text-decoration: none }
+    a:focus-visible { outline: 3px solid #bcd6ff; outline-offset: 6px }
+    header { padding: clamp(24px, 4vw, 56px) 0 clamp(36px, 5vw, 72px) }
+    .back, .action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 0 18px;
+      border: 1px solid #424346;
+      border-radius: 30px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6 }
+    h1, h2, p { margin: 0 }
+    h1 {
+      margin: clamp(44px, 6vw, 88px) 0 18px;
+      font: 600 clamp(38px, 6.4vw, 86px)/1.07 "Segoe UI", Arial, sans-serif;
+      letter-spacing: -.052em;
+      text-wrap: balance;
+    }
+    p { color: #b6b7ba; font-size: clamp(17px, 1.65vw, 22px); text-wrap: pretty }
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px), 1fr));
+      gap: 42px clamp(24px, 2.5vw, 36px);
+      padding-bottom: 72px;
+    }
+    .cover {
+      position: relative;
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1.92;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #222;
+      container-type: inline-size;
+    }
+    img { position: absolute; width: 100%; height: 100%; object-fit: cover }
+    .wordmark {
+      position: relative;
+      color: white;
+      font: 10cqw Georgia, serif;
+      letter-spacing: .13em;
+      padding-left: .13em;
+    }
+    .interior img { filter: brightness(.63) }
+    .info { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 8px; margin-top: 20px }
+    h2 { font-size: clamp(23px, 2.2vw, 32px); font-weight: 600; letter-spacing: -.035em; line-height: 1.2 }
+    .info p { font-size: 15px; margin-top: 5px }
+    .back:hover, main a:is(:hover, :focus-visible) .action { background: #f6f5f2; color: #101113 }
+    @media (max-width: 500px) {
+      .action { width: 100% }
+      .info { margin-top: 14px }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .back, .action { transition: color .2s, background-color .2s }
+      img { transition: transform .4s }
+      main a:hover img { transform: scale(1.035) }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="back" href="https://wilxq.github.io/">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M18 10H2m7-7-7 7 7 7"/></svg>
+      В портфолио
+    </a>
+    <h1>Демо-концепты сайтов</h1>
+    <p>Быстрые прототипы и концепты для локального бизнеса</p>
+  </header>
+  <main>
+    <a href="./kontur/">
+      <div class="cover interior" aria-hidden="true">
+        <img src="./kontur/assets/0.webp" alt=""><span class="wordmark">КОНТУР</span>
+      </div>
+      <div class="info">
+        <div>
+          <h2>Контур</h2>
+          <p>Мебель и ремонт</p>
+        </div>
+        <span class="action">Открыть демо
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+        </span>
+      </div>
+    </a>
+    <a href="./sushi-da-pizza/">
+      <div class="cover" aria-hidden="true">
+        <img src="./sushi-da-pizza/images/banner.jpg" alt="">
+      </div>
+      <div class="info">
+        <div>
+          <h2>Суши да Пицца</h2>
+          <p>Доставка еды</p>
+        </div>
+        <span class="action">Открыть демо
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+        </span>
+      </div>
+    </a>
+  </main>
+</body>
+</html>

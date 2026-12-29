@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Суши да Пицца — доставка роллов, пиццы и сетов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800;900&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="menu.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <g id="eyes" fill="#211e1a" stroke="none">
+      <ellipse cx="-18" cy="0" rx="6" ry="13"/><ellipse cx="18" cy="0" rx="6" ry="13"/>
+      <path d="M-23 21Q0 33 23 21C22 64-20 62-23 21"/>
+      <path fill="#ff6443" d="M-12 42Q-3 31 12 42Q0 54-12 42"/>
+    </g>
+    <g id="roll" stroke="#211e1a" stroke-width="5" stroke-linejoin="round">
+      <path fill="#363831" d="M-100 0V104a100 54 0 0 0 200 0V0Z"/>
+      <ellipse rx="100" ry="56" fill="#fffdf3"/>
+      <path fill="#ff713e" d="M-55-8Q-47-33-10-28L42-14Q66-2 40 18L4 29Q-57 28-55-8Z"/>
+      <path fill="#a5cb66" d="M-18 25L12-18 51-9 37 25Z"/>
+      <path d="M-79-3l6-6M-55 22l7 4M16-39l10 3M67 8l6-5M-26-41l-8 2" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <filter id="detail" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="arithmetic" k2="1.75" k3="-.75"/>
+    </filter>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Zm4 2V6a4 4 0 0 1 8 0v3"/></symbol>
+  </defs>
+</svg>
+<header><div class="wrap bar">
+  <a class="brand" href="#top"><svg viewBox="-110 -64 220 230" aria-hidden="true"><use href="#roll"/><use href="#eyes" transform="translate(0 91)" fill="white" style="filter:brightness(0) invert(1)"/></svg>Суши да<br>Пицца</a>
+  <nav id="nav"><a href="#menu">Меню</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a><a class="phone" hidden></a></nav>
+  <a class="phone" hidden></a>
+  <button class="order" id="open"><svg class="icon"><use href="#bag"/></svg>Заказать <span id="count" hidden></span></button>
+  <button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню сайта"><i></i><i></i></button>
+</div></header>
+<main>
+<section class="hero wrap">
+  <h1><img id="banner" src="images/banner.jpg" width="1280" height="514" alt="Суши да Пицца"></h1>
+  <div class="pitch">
+    <div><strong>Доставка в Ростове-на-Дону</strong><p>Ежедневно с 10:30 до 22:30</p></div>
+    <a class="cta" href="#menu">Смотреть меню <span aria-hidden="true">↘</span></a>
+  </div>
+</section>
+<section id="menu"><div class="wrap">
+  <div class="menu-head"><h2>Меню</h2>
+    <div id="filters" role="group" aria-label="Категории блюд"></div>
+  </div>
+  <input type="search" id="search" placeholder="Поиск по названию или составу" aria-label="Поиск по названию или составу">
+  <div id="cards"></div>
+  <button id="more">Показать ещё</button>
+  <details><summary>Полное меню с ценами и дополнениями</summary>
+    <p>Нажмите на лист, чтобы увеличить. Для просмотра деталей прокрутите изображение.</p>
+    <div class="sheets"><button><img id="rolls" src="images/rolls.png" alt="Меню роллов"></button><button><img id="other" src="images/other.png" alt="Пицца, сеты, супы, закуски, маки, десерты и соусы"></button></div>
+  </details>
+</div></section>
+<section id="delivery" class="wrap">
+  <h2>Доставка и акции</h2>
+  <div class="info">
+    <article><h3>До двери</h3>Позвоните по номеру <a class="phone"></a>, чтобы уточнить время и стоимость доставки по вашему адресу.</article>
+    <article><h3>Самовывоз</h3>Заберите заказ на ул. Немировича-Данченко, 70А. Если у вас есть пищевая аллергия, предупредите об этом при заказе.</article>
+    <article><h3>Пицца в подарок</h3>При самовывозе от 2 500 ₽ выберите пиццу 25 см — Пепперони, Ветчина-грибы или Ветчина-помидор. Уточните действие акции при заказе.</article>
+  </div>
+</section>
+</main>
+<footer id="contacts"><div class="wrap">
+  <img id="shop" src="images/shop.jpg" alt="Вход в Суши да Пицца"><div class="location"><h2>Контакты</h2><a class="phone" hidden></a><span id="address"></span><span id="hours"></span>
+  <a href="https://vk.ru/sushida61" target="_blank" rel="noopener">Суши да Пицца ВКонтакте ↗</a></div>
+</div></footer>
+<dialog id="zoom"><button aria-label="Закрыть">×</button><div><img alt="Увеличенное меню"></div></dialog>
+<dialog id="cart" aria-labelledby="cartTitle">
+  <button id="close" aria-label="Закрыть">×</button>
+  <h2 id="cartTitle">Ваш заказ</h2>
+  <div id="items"></div><p id="total" aria-live="polite"></p>
+  <button id="choose" class="cta">Перейти к меню</button>
+  <div id="checkout" hidden>
+    <label for="summary">Для оформления позвоните <a class="phone"></a> или скопируйте заказ и отправьте в сообщениях группы.</label>
+    <textarea id="summary" rows="5" readonly></textarea>
+    <button class="cta" id="copy">Скопировать</button>
+    <a href="https://vk.ru/sushida61" target="_blank" rel="noopener">Открыть VK ↗</a>
+  </div>
+</dialog>
+</body>
+</html>
