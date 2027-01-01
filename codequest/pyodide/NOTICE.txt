@@ -1,0 +1,5 @@
+Pyodide 0.27.7 (MPL-2.0) unmodified runtime files from the npm package pyodide@0.27.7.
+Source and notices: https://github.com/pyodide/pyodide/tree/0.27.7
+License: https://www.mozilla.org/MPL/2.0/
+Python and its standard library: https://docs.python.org/3.12/license.html
+Archive integrity: sha512-RUSVJlhQdfWfgO9hVHCiXoG+nVZQRS5D9FzgpLJ/VcgGBLSAKoPL8kTiOikxbHQm1kRISeWUBdulEgO26qpSRA==
